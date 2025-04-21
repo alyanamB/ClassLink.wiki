@@ -1,9 +1,55 @@
-Purpose: Detail the structure of the Firestore database used in the app.
+# Database Schema
 
-Database Diagram. Visual representation of the collections and documents.
+## Purpose  
+Detail the structure of the Firestore database used in the ClassLink app, including the organization of collections, document fields, and the relationships between them.
 
-Collections and Documents. Description of each collection and the structure of its documents.
+---
 
-Fields and Data Types. Details of the fields within each document, including data types and any relationships between collections.
+## Database Diagram
 
-JSON Schema. 305Soft standard JSON schema
+**Overview:**  
+A visual representation of the Firestore database, showing the collections, subcollections, and their relationships.
+
+_Include database schema diagram here:_  
+`![Database Diagram](../assets/database-diagram.png)`  
+<!-- Replace with actual path once image is uploaded -->
+
+---
+
+## Collections and Documents
+
+**Overview:**  
+Descriptions of each top-level collection in Firestore, including their purpose and the general structure of their documents.
+
+**Key Collections:**
+- Collection 1: Description
+- Collection 2: Description
+<!-- Add additional collections as needed -->
+
+---
+
+## Fields and Data Types
+
+**Overview:**  
+Details the fields used within each document, their data types, and any relationships or nested structures that exist between documents or collections.
+
+**Example Field Structure:**
+- `field_name_1`: `String` – Description
+- `field_name_2`: `Timestamp` – Description
+- `field_name_3`: `Reference` to `users` – Description
+
+---
+
+## JSON Schema
+
+**Overview:**  
+Standardized JSON representation of document structures based on the 305Soft format. This provides a consistent way to understand and validate data models across the app.
+
+```json
+{
+  "example_field": "value",
+  "another_field": 123,
+  "nested_object": {
+    "sub_field": true
+  }
+}
