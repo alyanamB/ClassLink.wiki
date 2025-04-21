@@ -1,4 +1,4 @@
-#  Welcome to the ClassLink Wiki
+# Welcome to the ClassLink Wiki
 
 > “Connection is the key to academic success.”  
 > _ClassLink bridges the gap between students, support, and collaboration._
@@ -6,7 +6,7 @@
 ---
 
 ##  What is ClassLink?
-
+ 
 ClassLink is a university-exclusive academic support platform designed to help students succeed by making it easy to:
 - 
 ***
