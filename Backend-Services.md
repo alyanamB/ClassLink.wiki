@@ -1,17 +1,74 @@
-**Purpose:** Detail the configuration and usage of various services integrated into the app.
+# Backend Services
 
-**Authentication.** Configuration and usage of Authentication, including the authentication method(s) used (e.g. email/password, Google, Facebook, etc) any custom rules or integrations
-- email and password
+## Purpose
+Detail the configuration and usage of various services integrated into the app.
 
-**Cloud Functions.**  n/a
+---
 
-**Database Security**. Describe database security rules and how/where they are set.
+## Authentication
 
-**Metrics/Analytics.**  Describe how all metrics are collected referring to specific services on the backend (e.g. Firebase Analytics).
+**Overview:**  
+Configuration and usage of authentication methods, including any custom rules or integrations.
 
-**A/B Testing.** Describe any A/B tests you have set up including what is being tested and the metrics used to evaluate.
-- Describe Attendees Section Visibility A/B Test
+**Methods Used:**
+- Email and password authentication via Firebase Auth
 
-**Remote Configuration.** If Remote Configuration is used with your app, then describe the configurations controlled by it and the typical instances in which a component would be updated.
-List and describe any other services you used (e.g. Firebase messaging)
-- Describe attendeesSection boolean Paramteter
+---
+
+## Cloud Functions
+
+**Overview:**  
+_No custom cloud functions are currently in use._
+
+---
+
+## Database Security
+
+**Overview:**  
+Describes the rules and restrictions applied to the Firestore database.
+
+- Firestore security rules restrict read/write access to authenticated users
+- Role-based access may be added in future iterations for tutors and admins
+
+---
+
+## Metrics & Analytics
+
+**Overview:**  
+Details how metrics are collected to monitor user engagement and behavior.
+
+- Metrics are collected using **Firebase Analytics**
+- Events tracked include logins, tutor messages, study session joins, and filter usage
+
+---
+
+## A/B Testing
+
+**Overview:**  
+Describes active A/B testing setup and evaluation metrics.
+
+**Current Test:**
+- **Attendees Section Visibility A/B Test**  
+  Tests whether hiding or showing the attendee list on study session cards affects engagement rates.
+
+**Evaluation:**
+- Metric: Percentage of users who click into study session details  
+- Split groups determined using Remote Config parameters
+
+---
+
+## Remote Configuration
+
+**Overview:**  
+Remote Config is used to dynamically update app behavior without requiring code redeployment.
+
+**Example Parameter:**
+- `attendeesSection` (Boolean)  
+  Controls visibility of the attendee list on session cards. Used in the current A/B test.
+
+---
+
+## Additional Services
+
+**Firebase Messaging:**  
+Currently not in use but may be considered for future push notifications.
