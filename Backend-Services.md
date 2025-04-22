@@ -45,7 +45,12 @@ Details how metrics are collected to monitor user engagement and behavior.
 ## A/B Testing
 
 **Overview:**  
-Describes active A/B testing setup and evaluation metrics.
+An A/B test has been set up using Firebase Remote Config to evaluate the impact of showing or hiding the attendee section in a study session. The test focuses on a boolean parameter called attendeeSection, which controls the visibility of a specific UI component—attendeeContainer. This parameter is set to true by default, meaning the attendee section is visible to users unless explicitly changed via Remote Config.
+The goal of this A/B test is to determine whether displaying the list of attendees affects user engagement or session participation. By toggling the attendeeSection parameter remotely, we can test different user experiences without needing to redeploy the app. The metric used to evaluate the outcome may include user retention, time spent in the session, or interactions per session, depending on what Firebase Analytics is tracking in conjunction with this configuration.
+
+The goal of this A/B test is to determine whether displaying the list of attendees affects user engagement or session participation. By toggling the attendeeSection parameter remotely, we can test different user experiences without needing to redeploy the app. The metric used to evaluate the outcome may include user retention, time spent in the session, or interactions per session, depending on what Firebase Analytics is tracking in conjunction with this configuration.
+
+
 
 **Current Test:**
 - **Attendees Section Visibility A/B Test**  
