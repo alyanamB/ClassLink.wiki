@@ -10,14 +10,15 @@ This document explains how the frontend and backend components interact, includi
 
 ## Architecture Diagram
 
-**Overview:**  
-_Architecture diagram coming soon._  
+**Overview:** 
+ 
+![Architecture Diagram]()
+ 
 _Current high-level system flow:_  
 - **Frontend:** FlutterFlow-generated Flutter app
 - **Backend:** Firebase services (Firestore, Authentication, Storage)
 - **Third-party integration:** Stripe (for tutor payments, planned)
 
-A visual diagram will be added to illustrate these interactions.
 ---
 
 ## Frontend Architecture
