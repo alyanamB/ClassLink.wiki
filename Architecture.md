@@ -11,8 +11,8 @@ This document explains how the frontend and backend components interact, includi
 ## Architecture Diagram
 
 **Overview:** 
- 
-![Architecture Diagram](ClassLink/assets/images/AchitectureDiagram.png)   
+
+<img src="https://github.com/alyanamB/ClassLink/blob/main/assets/images/AchitectureDiagram.png" alt="Architecture Diagram" width="500"/>
  
 _Current high-level system flow:_  
 - **Frontend:** FlutterFlow-generated Flutter app
