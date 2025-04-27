@@ -1,50 +1,57 @@
 # Architecture
 
 ## Purpose
-Provide a comprehensive overview of the system architecture of the ClassLink application, detailing both the frontend and backend components. This section serves as a foundational reference for understanding how various modules and services interconnect within the app’s overall design.
+The purpose of this architecture documentation is to provide a comprehensive overview of the ClassLink system design. ClassLink is a university-exclusive academic networking app that connects students with study sessions, tutors, and course-specific forums. 
+
+This document explains how the frontend and backend components interact, including data management, authentication flows, and third-party services. It serves as a foundational reference for developers, contributors, and future expansion efforts.
+
 
 ---
 
 ## Architecture Diagram
 
 **Overview:**  
-A visual representation of the system's architecture, illustrating the interaction between key components such as the frontend interface, backend services, authentication mechanisms, database schema, and third-party integrations.
+_Architecture diagram coming soon._  
+_Current high-level system flow:_  
+- **Frontend:** FlutterFlow-generated Flutter app
+- **Backend:** Firebase services (Firestore, Authentication, Storage)
+- **Third-party integration:** Stripe (for tutor payments, planned)
 
-_Include architecture diagram here:_  
-`![Architecture Diagram](../assets/architecture-diagram.png)`  
-<!-- Replace with the actual file path of your uploaded image -->
-
+A visual diagram will be added to illustrate these interactions.
 ---
 
 ## Frontend Architecture
 
 **Overview:**  
-The frontend is developed using **FlutterFlow**, a visual development platform that exports Flutter code, allowing rapid UI prototyping and customization. The interface is structured into modular components aligned with distinct user workflows, including tutor discovery, study session creation, and in-app messaging.
+The frontend of ClassLink is developed using **FlutterFlow**, a visual development platform that exports Flutter code, enabling rapid UI design and iteration. The user interface is modular, with screens organized around core user flows such as tutor discovery, study session creation, and course-specific forum participation.
 
 **Key Components:**
-- Modular page design with reusable custom components
-- State management through local, global, and Firestore-bound variables
-- Integration with Firebase Authentication for session handling
-- Conditional rendering based on user role (e.g., tutor, student)
+- Modular page design with reusable custom components (e.g., study session cards, tutor profiles)
+- State management using local, global, and Firestore-bound variables
+- Conditional rendering and visibility based on user role (e.g., tutor, student)
+- Authentication flows integrated with Firebase Authentication
 
 **Technologies and Libraries:**
-- Dart (underlying Flutter logic)
-- FlutterFlow UI Builder
-- Firebase Authentication and Firestore integrations via Flutter SDKs
+- Dart (underlying Flutter code)
+- FlutterFlow Visual Builder
+- Firebase Authentication (Flutter SDK)
+- Firestore Database (Flutter SDK integration)
+
 
 ---
 
 ## Backend Architecture
 
 **Overview:**  
-The backend leverages Firebase's suite of cloud services to deliver a scalable, serverless infrastructure. Core functionalities such as authentication, data persistence, analytics, and remote configuration are managed through Firebase. The architecture also allows for extensibility via custom Cloud Functions if required in future iterations.
+The backend architecture of ClassLink is fully serverless, utilizing Firebase’s cloud services for core functionalities. This setup provides scalability, rapid development, and low-maintenance infrastructure suitable for academic networking applications.
 
 **Key Services:**
-- **Firestore:** Document-based NoSQL database for storing user profiles, study sessions, forum threads, and messages
-- **Firebase Authentication:** Manages user sign-up, login, and session persistence
-- **Firebase Analytics:** Tracks user behavior for engagement metrics
-- **Remote Config:** Enables real-time UI behavior adjustments (e.g., A/B testing visibility)
-- **Cloud Functions (reserved):** Not currently implemented but supported for logic-heavy processes such as transactional handling or role-based access control
+- **Firestore:** Document-based NoSQL database used to store user profiles, study sessions, tutor listings, and forum messages
+- **Firebase Authentication:** Handles user registration, login, password resets, and session management
+- **Firebase Analytics:** Collects user engagement data for measuring feature effectiveness (e.g., study session participation rates)
+- **Firebase Storage (planned):** For hosting uploaded files such as profile pictures
+- **Remote Config (future addition):** Reserved for future UI experiments or A/B testing
 
 **Third-Party Services:**
-- **Stripe:** Used for managing tutor payments and platform fee deductions
+- **Stripe (planned):** To facilitate tutor payment transactions and enable earnings for students and alumni offering tutoring services.
+
