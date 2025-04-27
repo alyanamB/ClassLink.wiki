@@ -1,14 +1,14 @@
 # Backend Services
 
 ## Purpose
-Detail the configuration and usage of various services integrated into the app.
+Detail the configuration and usage of various backend services integrated into the ClassLink application, including authentication, database security, analytics, remote configuration, and A/B testing strategies.
 
 ---
 
 ## Authentication
 
 **Overview:**  
-Configuration and usage of authentication methods, including any custom rules or integrations.
+Authentication is handled using Firebase Authentication. It provides secure access control for users, enabling login, registration, and session management.
 
 **Methods Used:**
 - Email and password authentication via Firebase Auth
@@ -25,20 +25,40 @@ _No custom cloud functions are currently in use._
 ## Database Security
 
 **Overview:**  
-Describes the rules and restrictions applied to the Firestore database.
+Firestore security rules are enforced to protect user data integrity and privacy.
 
-- Firestore security rules restrict read/write access to authenticated users
-- Role-based access may be added in future iterations for tutors and admins
+**Current Rules:**
+
+* Authentication Required: All read and write operations are restricted to authenticated users.
+
+* Data Ownership Enforcement: Users can only read or write documents they own (e.g., personal profile, their posted study sessions).
+
+* Role-based Access (Planned):
+Future updates may implement tutor/admin-specific rules to grant enhanced permissions based on user roles (e.g., verified tutors managing sessions).
 
 ---
 
 ## Metrics & Analytics
 
 **Overview:**  
-Details how metrics are collected to monitor user engagement and behavior.
+Firebase Analytics is used to track user interactions and engagement across the ClassLink app.
 
-- Metrics are collected using **Firebase Analytics**
-- Events tracked include logins, tutor messages, study session joins, and filter usage
+**Tracked Events:**
+* signup CTR
+* User recommendation ratings
+* Daily active users
+* Retention
+* study sessions CTR
+* attend study sessions CTR
+* withdraw in study sessions CTR
+* create study sessions CTR
+* study sessions attending CTR
+
+**Purpose of Metrics:**
+* Measure user engagement and feature adoption
+* Identify areas for feature improvements
+* Support data-driven decisions (e.g., evaluating A/B tests)
+
 
 ---
 
