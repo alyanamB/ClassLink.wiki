@@ -33,7 +33,7 @@ This documentation covers everything from how the app is structured, to the logi
 | **[Database Schema](./Database-Schema)** | Firestore structure, collections, fields, and JSON |
 | **[Metrics](./Metrics)** | HEART framework, metric definitions, and analytics setup |
 | **[API Documentation](./API-Documentation)** | Web API and Cloud Function references |
-| **[Backend Services](./Backend-Services)** | Auth, Firestore rules, analytics, A/B tests, and more |
+| **[Backend Services](./Backend-Services)** | Authentication, Firestore rules, analytics, A/B tests, and more |
 
 ---
 
