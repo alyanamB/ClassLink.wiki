@@ -12,7 +12,7 @@ This document explains how the frontend and backend components interact, includi
 
 **Overview:** 
  
-![Architecture Diagram]()
+![Architecture Diagram](ClassLink/assets/images/AchitectureDiagram.png)   
  
 _Current high-level system flow:_  
 - **Frontend:** FlutterFlow-generated Flutter app
