@@ -19,12 +19,18 @@ _Include database schema diagram here:_
 ## Collections and Documents
 
 **Overview:**  
-Descriptions of each top-level collection in Firestore, including their purpose and the general structure of their documents.
+Each top-level collection in Firestore, including their purpose and the general structure of their documents.
 
-**Key Collections:**
-- Collection 1: Description
-- Collection 2: Description
-<!-- Add additional collections as needed -->
+**Key Collections:**c
+- users : Main collection to store all important user information with each document holding information for each user.  
+- tutors : Collection of all users who's "tutor_interest" variable is set to true. Each document contains important information regarding tutor accounts including their availability and the courses they are tutoring for. 
+- study_sessions : collection of the study sessions with each document containing the details of that specific study session. 
+- nps_response : collection of responses to the NPS Survey with each document containing the rating given by the user.
+- majors : collection with each document representing a specific academic major. 
+- chats : collection of the different chats with each document containing important information about the chat including the last message sent, the users in that chat, and the Date/Time the chat was created.  
+- forumns : collection of the different forums with each document containing important information about that specific forum including a user count, the last message sent, and when the forum was created. 
+- chat_messages : collection of the individual chat messages sent with the documents including the message itself, the sender, and the chat reference. 
+- forumns_chat : collection of the individual messages sent in the forums with the documents including the message itself, the sender, and the message reference. 
 
 ---
 
