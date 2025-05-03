@@ -11,7 +11,7 @@ Detail the structure of the Firestore database used in the ClassLink app, includ
 A visual representation of the Classlink Firestore database, showing the collections, subcollections, and their relationships.
 
 _Database schema diagram:_  
-<img src="https://github.com/alyanamB/ClassLink/blob/main/assets/images/[firestore-db-diagram.pdf]" alt="Architecture Diagram" width="500"/>
+<img src="https://github.com/alyanamB/ClassLink/blob/main/assets/images/firestore-db-diagram.pdf" alt="Diagram" width="500"/>
 
 
 ---
