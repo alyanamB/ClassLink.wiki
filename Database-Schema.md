@@ -21,7 +21,8 @@ _Include database schema diagram here:_
 **Overview:**  
 Each top-level collection in Firestore, including their purpose and the general structure of their documents.
 
-**Key Collections:**c
+**Key Collections:**
+
 - users : Main collection to store all important user information with each document holding information for each user.  
 - tutors : Collection of all users who's "tutor_interest" variable is set to true. Each document contains important information regarding tutor accounts including their availability and the courses they are tutoring for. 
 - study_sessions : collection of the study sessions with each document containing the details of that specific study session. 
