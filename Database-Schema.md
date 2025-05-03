@@ -40,10 +40,46 @@ Each top-level collection in Firestore, including their purpose and the general 
 **Overview:**  
 Details the fields used within each document, their data types, and any relationships or nested structures that exist between documents or collections.
 
-**Example Field Structure:**
-- `field_name_1`: `String` – Description
-- `field_name_2`: `Timestamp` – Description
-- `field_name_3`: `Reference` to `users` – Description
+**Example of the "users" Field Structure:**
+
+- academic_status
+"Undergraduate"
+(string)
+
+
+- created_time
+April 30, 2025 at 12:49:13 PM UTC-4
+(timestamp)
+
+
+- display_name
+"testing 16"
+(string)
+
+
+- email
+"testing16@uri.edu"
+(string)
+
+
+- major
+"Computer Science"
+(string)
+
+
+- photo_url
+""
+(string)
+
+
+- tutor_interest
+false
+(boolean)
+
+
+uid
+"9LSNzTcY7xhuYA74omGvkSQcLb42"
+
 
 ---
 
